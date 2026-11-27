@@ -106,8 +106,8 @@ const HeroSection = () => {
               transition={{ delay: 0.15 }}
               className="font-mono text-sm text-muted-foreground mb-3"
             >
-              <span className="text-accent">›</span> full stack engineer{" "}
-              <span className="text-primary">@yasowant.dev</span>
+              <span className="text-accent">›</span> senior sde{" "}
+              <span className="text-primary">@brillio</span>
               <span className="logo-cursor inline-block w-2 h-4 ml-1 align-middle bg-accent rounded-[2px]" />
             </motion.p>
 
@@ -217,7 +217,7 @@ const HeroSection = () => {
               {[
                 { icon: Github, href: "https://github.com/Yasowant", label: "GitHub" },
                 { icon: Linkedin, href: "https://linkedin.com/in/yasowant-nayak", label: "LinkedIn" },
-                { icon: Instagram, href: "https://www.instagram.com/yasowant.dev/", label: "Instagram @yasowant.dev" },
+                { icon: Instagram, href: "https://www.instagram.com/yasowant.exe/", label: "Instagram @yasowant.exe" },
                 { icon: Twitter, href: "https://x.com/yash2062", label: "X (Twitter) @yash2062" },
                 { icon: Mail, href: "mailto:yasowant1998@gmail.com", label: "Email" },
               ].map(({ icon: Icon, href, label }, i) => (

@@ -509,6 +509,7 @@ Last updated: ${TODAY}
 
 - Full name: ${NAME}
 - Role: Full Stack Software Engineer (React + Node.js)
+- Current position: Senior Software Development Engineer at Brillio, Bangalore (since Nov 2026)
 - Also works as: freelance full stack developer, available for contract work
 - Location: Bangalore, Karnataka, India — works remotely worldwide
 - Experience: 3+ years shipping production software
@@ -517,7 +518,7 @@ Last updated: ${TODAY}
 - Currently: ${SITE}/now
 - GitHub: https://github.com/Yasowant
 - LinkedIn: https://www.linkedin.com/in/yasowant-nayak
-- Instagram: https://www.instagram.com/yasowant.dev (@yasowant.dev)
+- Instagram: https://www.instagram.com/yasowant.exe (@yasowant.exe)
 - X (Twitter): https://x.com/yash2062 (@yash2062)
 - Medium: https://medium.com/@yasowant1998
 - Resume (PDF): ${SITE}/resume.pdf

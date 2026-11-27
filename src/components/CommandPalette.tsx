@@ -42,7 +42,7 @@ const sections = [
 const socials = [
   { name: "GitHub", url: "https://github.com/Yasowant", icon: Github },
   { name: "LinkedIn", url: "https://www.linkedin.com/in/yasowant-nayak", icon: Linkedin },
-  { name: "Instagram @yasowant.dev", url: "https://www.instagram.com/yasowant.dev/", icon: Instagram },
+  { name: "Instagram @yasowant.exe", url: "https://www.instagram.com/yasowant.exe/", icon: Instagram },
   { name: "X / Twitter", url: "https://x.com/yash2062", icon: Twitter },
   { name: "Medium", url: "https://medium.com/@yasowant1998", icon: Newspaper },
 ];

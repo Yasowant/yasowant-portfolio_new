@@ -12,6 +12,22 @@ import {
 const experiences = [
   {
     type: "Work Experience",
+    title: "Senior Software Development Engineer",
+    company: "Brillio",
+    period: "Nov 2026 - Present",
+    location: "Bangalore, India",
+    description:
+      "Senior Software Development Engineer at Brillio, a global digital technology consulting company — building backend-heavy full-stack solutions with Node.js and React for enterprise clients.",
+    highlights: [
+      "Joined Brillio's Bangalore engineering team as a Senior SDE (Nov 2026)",
+      "Focused on backend-heavy full-stack delivery — Node.js, Express, REST APIs and React",
+      "Bringing 3+ years of multi-tenant SaaS experience to enterprise client engagements",
+    ],
+    icon: Briefcase,
+    color: "from-primary to-accent",
+  },
+  {
+    type: "Work Experience",
     title: "Software Developer",
     company: "SPM Global Technologies",
     period: "Aug 2023 - Oct 2026",
@@ -26,7 +42,7 @@ const experiences = [
       "Architected 15+ REST, SOAP & GraphQL APIs secured with JWT and role-based access",
     ],
     icon: Briefcase,
-    color: "from-primary to-accent",
+    color: "from-violet-500 to-fuchsia-500",
   },
   {
     type: "Work Experience",

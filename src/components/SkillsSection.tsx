@@ -177,10 +177,10 @@ const SkillsSection = () => {
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-75" />
                 <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-accent" />
               </span>
-              Open to work
+              Open to freelance
             </span>
             <p className="text-sm text-muted-foreground my-3">
-              Full-time roles and remote freelance projects.
+              Senior SDE at Brillio — open to select remote freelance projects.
             </p>
             <a
               href={BOOKING_URL || "#contact"}

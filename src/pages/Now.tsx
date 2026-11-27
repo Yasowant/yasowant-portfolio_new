@@ -16,7 +16,7 @@ import profilePhoto from "@/assets/profile-photo.jpg";
  * >>> Update NOW_UPDATED and the three lists below roughly once a month. <<<
  * A stale /now page is worse than no /now page.
  */
-const NOW_UPDATED = "2026-10-20";
+const NOW_UPDATED = "2026-11-27";
 
 interface NowItem {
   text: string;
@@ -26,7 +26,10 @@ interface NowItem {
 
 const CURRENTLY: NowItem[] = [
   {
-    text: "Wrapped up three-plus years at SPM Global Technologies (Aug 2023 – Oct 2026), where I led a multi-tenant SaaS platform serving 8+ enterprise organisations — now open to new full-stack roles and freelance work.",
+    text: "Joined Brillio in Bangalore as a Senior Software Development Engineer (Nov 2026), working on backend-heavy full-stack delivery with Node.js and React.",
+  },
+  {
+    text: "Before that: three-plus years at SPM Global Technologies (Aug 2023 – Oct 2026), leading a multi-tenant SaaS platform serving 8+ enterprise organisations.",
   },
   {
     text: "Running Esscentra Prep in production at prep.esscentra.in — an AI interview and exam preparation planner built and deployed end-to-end.",
@@ -147,8 +150,8 @@ const Now = () => {
             </h1>
             <p className="text-lg text-muted-foreground leading-relaxed max-w-2xl">
               Yasowant Nayak is a Full Stack Software Engineer in Bangalore,
-              India, who recently wrapped up three-plus years at SPM Global
-              Technologies and is running Esscentra Prep in production. Yasowant Nayak is available for remote freelance
+              India, now a Senior Software Development Engineer at Brillio after
+              three-plus years at SPM Global Technologies, and running Esscentra Prep in production. Yasowant Nayak is available for remote freelance
               and contract work with clients in India, the UK, the US and
               Europe.
             </p>

@@ -27,8 +27,8 @@ const contactInfo = [
   {
     icon: Instagram,
     label: "Instagram",
-    value: "@yasowant.dev",
-    href: "https://www.instagram.com/yasowant.dev/",
+    value: "@yasowant.exe",
+    href: "https://www.instagram.com/yasowant.exe/",
   },
   {
     icon: Twitter,

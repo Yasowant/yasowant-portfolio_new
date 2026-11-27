@@ -16,8 +16,14 @@ const profile: KnowledgeChunk[] = [
   {
     id: "profile",
     title: "About Yasowant Nayak — profile summary",
-    text: "Yasowant Nayak is a Full Stack Software Engineer in Bangalore, India with 3+ years of experience building production SaaS with React, TypeScript, Node.js and Express. He scaled a multi-tenant SaaS platform to 8+ enterprise organisations, cut page loads 40% and release time 50%. He is available for full-time roles and remote freelance work.",
+    text: "Yasowant Nayak is a Full Stack Software Engineer in Bangalore, India with 3+ years of experience building production SaaS with React, TypeScript, Node.js and Express. He scaled a multi-tenant SaaS platform to 8+ enterprise organisations, cut page loads 40% and release time 50%. Since November 2026 he has been a Senior Software Development Engineer at Brillio in Bangalore, and he takes on select remote freelance work.",
     url: `${SITE}/#about`,
+  },
+  {
+    id: "exp-brillio",
+    title: "Current role — Senior Software Development Engineer at Brillio (Nov 2026 – present)",
+    text: "Yasowant Nayak joined Brillio, a global digital technology consulting company, as a Senior Software Development Engineer in Bangalore in November 2026. He works on backend-heavy full-stack delivery with Node.js, Express, REST APIs and React.",
+    url: `${SITE}/#experience`,
   },
   {
     id: "exp-spm",
@@ -52,7 +58,7 @@ const profile: KnowledgeChunk[] = [
   {
     id: "contact",
     title: "Contact, social links, Instagram and X (Twitter)",
-    text: "Email: yasowant1998@gmail.com. Instagram: @yasowant.dev (instagram.com/yasowant.dev) for dev tips and build updates. X (Twitter): @yash2062 (x.com/yash2062). LinkedIn: linkedin.com/in/yasowant-nayak. GitHub: github.com/Yasowant. Medium: medium.com/@yasowant1998. Resume: yasowantdev.info/resume.pdf. Or use the contact form on the site.",
+    text: "Email: yasowant1998@gmail.com. Instagram: @yasowant.exe (instagram.com/yasowant.exe) for dev tips and build updates. X (Twitter): @yash2062 (x.com/yash2062). LinkedIn: linkedin.com/in/yasowant-nayak. GitHub: github.com/Yasowant. Medium: medium.com/@yasowant1998. Resume: yasowantdev.info/resume.pdf. Or use the contact form on the site.",
     url: `${SITE}/#contact`,
   },
 ];

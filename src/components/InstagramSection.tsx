@@ -2,7 +2,7 @@ import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
 import { Instagram, ArrowUpRight, Code2, Sparkles, Bot, Rocket } from "lucide-react";
 
-const IG_URL = "https://www.instagram.com/yasowant.dev/";
+const IG_URL = "https://www.instagram.com/yasowant.exe/";
 
 const topics = [
   { icon: Code2, label: "React & Node tips" },
@@ -39,7 +39,7 @@ const InstagramSection = () => {
                 <div>
                   <p className="text-sm text-muted-foreground">Follow along on Instagram</p>
                   <p className="text-2xl md:text-3xl font-extrabold bg-gradient-to-r from-[#f58529] via-[#dd2a7b] to-[#8134af] bg-clip-text text-transparent">
-                    @yasowant.dev
+                    @yasowant.exe
                   </p>
                 </div>
               </div>

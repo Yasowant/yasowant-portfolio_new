@@ -118,6 +118,7 @@ const HeroTerminal = () => {
       case "work":
         return (
           <div className="space-y-0.5">
+            <div><span className="text-accent">2026–now</span> Senior Software Development Engineer · Brillio, Bangalore</div>
             <div><span className="text-accent">2023–2026</span> Software Developer · SPM Global Technologies — multi-tenant SaaS for 8+ enterprise orgs</div>
             <div><span className="text-accent">2022–2023</span> Full Stack Developer · JSpiders</div>
             <div className="text-muted-foreground"><A onClick={() => scrollToTarget("#experience")}>see full timeline ↓</A></div>
@@ -156,7 +157,7 @@ const HeroTerminal = () => {
           <span>
             <a className="text-primary hover:underline" href="https://github.com/Yasowant" target="_blank" rel="noopener noreferrer">github</a> ·{" "}
             <a className="text-primary hover:underline" href="https://www.linkedin.com/in/yasowant-nayak" target="_blank" rel="noopener noreferrer">linkedin</a> ·{" "}
-            <a className="text-primary hover:underline" href="https://www.instagram.com/yasowant.dev/" target="_blank" rel="noopener noreferrer">instagram</a> ·{" "}
+            <a className="text-primary hover:underline" href="https://www.instagram.com/yasowant.exe/" target="_blank" rel="noopener noreferrer">instagram</a> ·{" "}
             <a className="text-primary hover:underline" href="https://x.com/yash2062" target="_blank" rel="noopener noreferrer">x</a>
           </span>
         );

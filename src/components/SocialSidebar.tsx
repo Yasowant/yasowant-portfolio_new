@@ -8,7 +8,7 @@ const socials = [
   },
   {
     icon: Instagram,
-    href: 'https://www.instagram.com/yasowant.dev/',
+    href: 'https://www.instagram.com/yasowant.exe/',
     label: 'Instagram',
   },
   {

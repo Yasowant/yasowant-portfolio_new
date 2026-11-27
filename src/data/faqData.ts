@@ -12,7 +12,7 @@ export const faqs: Faq[] = [
   {
     question: "Who is Yasowant Nayak?",
     answer:
-      "Yasowant Nayak is a Full Stack Software Engineer based in Bangalore, India, with 3+ years of experience building production SaaS applications with React, TypeScript and Node.js. From August 2023 to October 2026 he led full-stack development of a multi-tenant SaaS platform at SPM Global Technologies serving 8+ enterprise organisations. He also takes on remote freelance work for clients in India, the UK, the US and Europe.",
+      "Yasowant Nayak is a Full Stack Software Engineer based in Bangalore, India, with 3+ years of experience building production SaaS applications with React, TypeScript and Node.js. Since November 2026 he has been a Senior Software Development Engineer at Brillio in Bangalore. From August 2023 to October 2026 he led full-stack development of a multi-tenant SaaS platform at SPM Global Technologies serving 8+ enterprise organisations. He also takes on remote freelance work for clients in India, the UK, the US and Europe.",
   },
   {
     question: "What technologies does Yasowant Nayak work with?",
@@ -42,6 +42,6 @@ export const faqs: Faq[] = [
   {
     question: "How do you contact or hire Yasowant Nayak?",
     answer:
-      "Email yasowant1998@gmail.com, use the contact form at yasowantdev.info, or reach him on LinkedIn at linkedin.com/in/yasowant-nayak GitHub at github.com/Yasowant, Instagram at instagram.com/yasowant.dev (@yasowant.dev), or X (Twitter) at x.com/yash2062 (@yash2062). His resume is available at yasowantdev.info/resume.pdf.",
+      "Email yasowant1998@gmail.com, use the contact form at yasowantdev.info, or reach him on LinkedIn at linkedin.com/in/yasowant-nayak GitHub at github.com/Yasowant, Instagram at instagram.com/yasowant.exe (@yasowant.exe), or X (Twitter) at x.com/yash2062 (@yash2062). His resume is available at yasowantdev.info/resume.pdf.",
   },
 ];
