@@ -23,7 +23,7 @@ const NotFound = () => {
 
   const destinations = [
     { icon: Home, label: "Homepage", detail: "Skills, experience and contact", to: "/" },
-    { icon: FolderGit2, label: "Projects", detail: "Four production applications", to: "/projects" },
+    { icon: FolderGit2, label: "Projects", detail: "Production applications", to: "/projects" },
     { icon: FileText, label: "Articles", detail: "Backend and frontend engineering", to: "/blog" },
     { icon: Mail, label: "Get in touch", detail: "Freelance and contract enquiries", to: "/#contact" },
   ];
