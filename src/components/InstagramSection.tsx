@@ -14,7 +14,7 @@ const topics = [
 /** Follow-on-Instagram banner with the platform's signature gradient. */
 const InstagramSection = () => {
   const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, margin: "-80px" });
+  const isInView = useInView(ref, { once: true, margin: "0px 0px 250px 0px" });
 
   return (
     <section id="instagram" className="py-8 md:py-10">
