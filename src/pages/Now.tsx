@@ -35,10 +35,6 @@ const CURRENTLY: NowItem[] = [
     text: "Running Esscentra Prep in production at prep.esscentra.in — an AI interview and exam preparation planner built and deployed end-to-end.",
     projectSlug: "esscentra-prep",
   },
-  {
-    text: "Maintaining SmaartQR, an emergency-response platform with 50,000+ registered users.",
-    projectSlug: "smaartqr",
-  },
 ];
 
 const AVAILABILITY: NowItem[] = [
