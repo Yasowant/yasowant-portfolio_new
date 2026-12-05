@@ -43,6 +43,11 @@ const data: Skill[] = [
 ];
 const devops: Skill[] = [
   { name: "AWS", icon: "AWS" },
+  { name: "Amazon Connect" },
+  { name: "AWS Lambda" },
+  { name: "Amazon Lex" },
+  { name: "DynamoDB" },
+  { name: "Terraform" },
   { name: "Docker", icon: "Docker" },
   { name: "GitHub Actions", icon: "GitHubActions" },
   { name: "CI/CD" },
