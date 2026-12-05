@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Github, Linkedin, Mail, Instagram, Twitter, Download, Sparkles, ArrowUpRight } from "lucide-react";
+import { Github, Linkedin, Mail, Instagram, Twitter, Download, Sparkles, ArrowUpRight, Award } from "lucide-react";
 import profilePhoto from "@/assets/profile-photo.jpg";
 import { useTilt } from "@/hooks/useTilt";
 import { openAIChat } from "@/lib/aiChatBus";
@@ -185,7 +185,26 @@ const HeroSection = () => {
               </button>
             </motion.div>
 
-            {/* Featured project highlight */}
+            {/* NEW: AWS badge announcement */}
+          <motion.a
+            href="#experience"
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.52 }}
+            className="group relative flex w-fit mx-auto lg:mx-0 flex-wrap items-center gap-x-2 gap-y-1 px-4 py-2 mb-3 rounded-full glass-card text-sm font-medium border border-amber-400/50 shadow-lg shadow-amber-500/20 hover:border-amber-300 transition-colors"
+          >
+            <span className="rounded-full bg-gradient-to-r from-amber-400 to-orange-500 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-black animate-pulse">
+              New
+            </span>
+            <Award className="w-4 h-4 text-amber-400 shrink-0" />
+            <span className="font-semibold text-foreground">AWS badge earned</span>
+            <span className="hidden sm:inline text-muted-foreground">
+              — Amazon Connect Communications Specialist
+            </span>
+            <ArrowUpRight className="w-3.5 h-3.5 text-amber-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+          </motion.a>
+
+          {/* Featured project highlight */}
             <motion.a
               href="https://prep.esscentra.in/"
               target="_blank"
