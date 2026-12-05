@@ -109,7 +109,7 @@ const ExperienceSection = () => {
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
+          viewport={{ once: true, margin: "0px 0px 250px 0px" }}
           transition={{ duration: 0.6 }}
           className="text-center mb-10"
         >
@@ -143,7 +143,7 @@ const ExperienceSection = () => {
                 key={index}
                 initial={{ opacity: 0, y: 40 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "-60px" }}
+                viewport={{ once: true, margin: "0px 0px 250px 0px" }}
                 transition={{ duration: 0.55, ease: "easeOut" }}
                 className={`relative flex items-start mb-10 last:mb-0 ${
                   isLeft ? "md:flex-row" : "md:flex-row-reverse"
@@ -227,7 +227,7 @@ const ExperienceSection = () => {
                             key={hIndex}
                             initial={{ opacity: 0, x: -10 }}
                             whileInView={{ opacity: 1, x: 0 }}
-                            viewport={{ once: true }}
+                            viewport={{ once: true, margin: "0px 0px 250px 0px" }}
                             transition={{ delay: hIndex * 0.08 }}
                             className={`flex items-start gap-2.5 text-sm ${
                               isNew
@@ -259,7 +259,7 @@ const ExperienceSection = () => {
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
+          viewport={{ once: true, margin: "0px 0px 250px 0px" }}
           transition={{ duration: 0.6, delay: 0.2 }}
           className="mt-10 grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6"
         >
