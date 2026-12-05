@@ -171,7 +171,7 @@ const SkillsSection = () => {
             <div>
               <div className="text-5xl font-bold gradient-text leading-none font-display">3+</div>
               <p className="mt-2 text-sm text-muted-foreground">
-                years shipping production SaaS for 8+ enterprise organisations
+                years shipping production SaaS — from multi-tenant platforms to AI products
               </p>
             </div>
           </Tile>

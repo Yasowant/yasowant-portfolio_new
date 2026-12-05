@@ -34,7 +34,7 @@ const profile: KnowledgeChunk[] = [
   {
     id: "exp-jspiders",
     title: "Work experience — Full Stack Developer at JSpiders (Sep 2022 – Jul 2023)",
-    text: "Built mobile-first, cross-browser React.js interfaces and Java backend logic with RESTful APIs. Raised user engagement 20% with responsive UIs and increased online sales 30% with a full-stack e-commerce app.",
+    text: "Built mobile-first, cross-browser React.js interfaces and Java backend logic with RESTful APIs. Raised user engagement 20% with responsive UIs and built a full-stack e-commerce app with a React frontend and Java REST backend.",
     url: `${SITE}/#experience`,
   },
   {

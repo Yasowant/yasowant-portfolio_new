@@ -181,7 +181,7 @@ const AISection = () => {
               <span className="h-3 w-3 rounded-full bg-[#28c840]" />
               <span className="ml-3 font-mono text-xs text-white/50">rag.ts</span>
             </div>
-            <pre className="flex-1 overflow-x-auto p-4 text-[12.5px] leading-relaxed font-mono">
+            <pre className="overflow-x-auto p-4 text-[12.5px] leading-relaxed font-mono">
 <code><span className="text-[#ff7b72]">export async function</span> <span className="text-[#d2a8ff]">answer</span>(q: <span className="text-[#79c0ff]">string</span>) {"{"}
 {"  "}<span className="text-[#8b949e]">// 1. embed the question</span>
 {"  "}<span className="text-[#ff7b72]">const</span> v = <span className="text-[#ff7b72]">await</span> <span className="text-[#d2a8ff]">embed</span>(q);
@@ -198,6 +198,18 @@ const AISection = () => {
 {"  "}{"}"});
 {"}"}</code>
             </pre>
+            <div className="mt-auto border-t border-white/10 p-4 font-mono text-[12px] leading-relaxed">
+              <div className="text-white/40 mb-2">› output</div>
+              <div>
+                <span className="text-[#7ee787]">answer</span>(<span className="text-[#a5d6ff]">"What stack does Yasowant use?"</span>)
+              </div>
+              <div className="mt-1 text-white/80">
+                React, TypeScript and Node.js, with MongoDB and PostgreSQL{" "}
+                <span className="text-[#79c0ff]">[1]</span>
+                <span className="ml-0.5 inline-block h-3.5 w-1.5 translate-y-0.5 animate-pulse bg-[#c9d1d9]" aria-hidden="true" />
+              </div>
+              <div className="mt-2 text-white/40">sources: about.md · resume.pdf</div>
+            </div>
           </motion.div>
         </div>
 

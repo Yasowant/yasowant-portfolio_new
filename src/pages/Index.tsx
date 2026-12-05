@@ -12,7 +12,6 @@ import FreelancerSection from '@/components/FreelancerSection';
 import BlogSection from '@/components/BlogSection';
 import ExperienceSection from '@/components/ExperienceSection';
 import FaqSection from '@/components/FaqSection';
-import InstagramSection from '@/components/InstagramSection';
 import ContactSection from '@/components/ContactSection';
 import TestimonialsSection from '@/components/TestimonialsSection';
 import Footer from '@/components/Footer';
@@ -30,13 +29,12 @@ const Index = () => {
         <SkillsSection />
         <AISection />
         <ProjectsSection />
-        <GitHubSection />
-        <FreelancerSection />
         <ExperienceSection />
         <TestimonialsSection />
+        <GitHubSection />
         <BlogSection />
+        <FreelancerSection />
         <FaqSection />
-        <InstagramSection />
         <ContactSection />
       </main>
       <Footer />

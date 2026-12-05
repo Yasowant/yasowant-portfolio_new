@@ -56,7 +56,7 @@ const experiences = [
       "Built mobile-first, cross-browser React.js interfaces and scalable backend logic in Java, applying object-oriented design and RESTful API patterns.",
     highlights: [
       "Raised user engagement 20% with responsive, cross-browser UIs",
-      "Increased online sales 30% with a full-stack e-commerce app",
+      "Built a full-stack e-commerce app with a React frontend and Java REST backend",
       "Designed RESTful APIs and CRUD operations with authentication",
       "Applied OOP design to keep backend modules maintainable",
     ],
@@ -255,32 +255,6 @@ const ExperienceSection = () => {
           })}
         </div>
 
-        {/* Summary stats */}
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "0px 0px 250px 0px" }}
-          transition={{ duration: 0.6, delay: 0.2 }}
-          className="mt-10 grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6"
-        >
-          {[
-            { value: "3+", label: "Years Experience" },
-            { value: "8+", label: "Enterprise Orgs Served" },
-            { value: "40%", label: "Faster Page Loads" },
-            { value: "50%", label: "Faster Releases" },
-          ].map((stat, index) => (
-            <motion.div
-              key={index}
-              whileHover={{ scale: 1.05, y: -4 }}
-              className="text-center p-5 glass-card rounded-2xl"
-            >
-              <div className="text-3xl font-bold gradient-text mb-1">
-                {stat.value}
-              </div>
-              <div className="text-sm text-muted-foreground">{stat.label}</div>
-            </motion.div>
-          ))}
-        </motion.div>
       </div>
     </section>
   );

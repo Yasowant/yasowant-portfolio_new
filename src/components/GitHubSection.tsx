@@ -2,20 +2,11 @@ import { motion, useInView } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
 import {
   Github,
-  Star,
-  GitFork,
-  Users,
   BookMarked,
   ExternalLink,
 } from "lucide-react";
 
 const GITHUB_USERNAME = "Yasowant";
-
-interface GitHubUser {
-  public_repos: number;
-  followers: number;
-  following: number;
-}
 
 interface GitHubRepo {
   id: number;
@@ -29,6 +20,44 @@ interface GitHubRepo {
   updated_at: string;
 }
 
+/**
+ * Hand-picked repos shown on the home page, in this order. The live GitHub
+ * description wins when one is set; otherwise the fallback below is shown,
+ * so a card never reads "No description provided."
+ */
+const FEATURED_REPOS: { name: string; description: string }[] = [
+  {
+    name: "backend-toolkit",
+    description:
+      "Typed, modular reliability utilities for Node.js & Express — errors, retries, RBAC, pagination, graceful shutdown.",
+  },
+  {
+    name: "backend-survey-saas-platform",
+    description:
+      "Survesy backend — multi-tenant survey API with auth, RBAC, conditional logic, analytics and subscriptions.",
+  },
+  {
+    name: "frontend-survey-saas-platform",
+    description:
+      "Survesy frontend — drag-and-drop survey builder and live analytics in React, TypeScript and TanStack Router.",
+  },
+  {
+    name: "hisaab-be",
+    description:
+      "Hisaab expense-splitter API — TypeScript, Express and PostgreSQL with Prisma.",
+  },
+  {
+    name: "hisaab-fe",
+    description:
+      "Hisaab expense-splitter web app — split bills, track balances and settle up with friends.",
+  },
+  {
+    name: "node-auth-job-be",
+    description:
+      "Production-style Node.js auth service — JWT access/refresh tokens, roles and protected routes.",
+  },
+];
+
 const langColor: Record<string, string> = {
   JavaScript: "#f1e05a",
   TypeScript: "#3178c6",
@@ -40,33 +69,11 @@ const langColor: Record<string, string> = {
   Vue: "#41b883",
 };
 
-const StatPill = ({
-  icon: Icon,
-  value,
-  label,
-}: {
-  icon: typeof Star;
-  value: string | number;
-  label: string;
-}) => (
-  <div className="glass-card rounded-2xl px-5 py-4 flex items-center gap-3">
-    <div className="p-2.5 rounded-xl bg-primary/15 border border-primary/25">
-      <Icon className="w-5 h-5 text-primary" />
-    </div>
-    <div>
-      <div className="text-2xl font-bold gradient-text leading-none">{value}</div>
-      <div className="text-xs text-muted-foreground mt-1">{label}</div>
-    </div>
-  </div>
-);
-
 const GitHubSection = () => {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: "0px 0px 250px 0px" });
 
-  const [user, setUser] = useState<GitHubUser | null>(null);
   const [repos, setRepos] = useState<GitHubRepo[]>([]);
-  const [totalStars, setTotalStars] = useState<number>(0);
   const [loading, setLoading] = useState(true);
   const [errored, setErrored] = useState(false);
 
@@ -74,33 +81,20 @@ const GitHubSection = () => {
     let active = true;
     const load = async () => {
       try {
-        const [uRes, rRes] = await Promise.all([
-          fetch(`https://api.github.com/users/${GITHUB_USERNAME}`),
-          fetch(
-            `https://api.github.com/users/${GITHUB_USERNAME}/repos?per_page=100&sort=updated`
-          ),
-        ]);
-        if (!uRes.ok || !rRes.ok) throw new Error("GitHub API error");
-        const uData: GitHubUser = await uRes.json();
+        const rRes = await fetch(
+          `https://api.github.com/users/${GITHUB_USERNAME}/repos?per_page=100&sort=updated`
+        );
+        if (!rRes.ok) throw new Error("GitHub API error");
         const rData: GitHubRepo[] = await rRes.json();
         if (!active) return;
 
-        const stars = rData.reduce(
-          (sum, r) => sum + (r.stargazers_count || 0),
-          0
-        );
-        const top = rData
-          .filter((r) => !r.fork)
-          .sort(
-            (a, b) =>
-              b.stargazers_count - a.stargazers_count ||
-              new Date(b.updated_at).getTime() - new Date(a.updated_at).getTime()
-          )
-          .slice(0, 6);
+        const byName = new Map(rData.map((r) => [r.name, r]));
+        const top = FEATURED_REPOS.flatMap(({ name, description }) => {
+          const r = byName.get(name);
+          return r ? [{ ...r, description: r.description || description }] : [];
+        });
 
-        setUser(uData);
         setRepos(top);
-        setTotalStars(stars);
       } catch {
         if (active) setErrored(true);
       } finally {
@@ -130,42 +124,18 @@ const GitHubSection = () => {
         >
           <h2 className="text-3xl md:text-4xl font-bold text-center mb-4 flex items-center justify-center gap-3">
             <Github className="w-8 h-8 text-primary" />
-            <span className="gradient-text">GitHub Activity</span>
+            <span className="gradient-text">Selected Repositories</span>
           </h2>
           <div className="w-20 h-1 bg-gradient-to-r from-primary to-accent mx-auto mb-6 rounded-full" />
           <p className="text-muted-foreground text-center max-w-2xl mx-auto mb-8">
-            Live, real-time data pulled straight from my GitHub profile — open
-            source work, repositories, and contributions.
+            A few repositories worth a look — backend services, full-stack
+            products and the tooling behind them.
           </p>
-
-          {/* Live stats */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto mb-8">
-            <StatPill
-              icon={BookMarked}
-              value={loading ? "—" : user?.public_repos ?? "—"}
-              label="Public Repos"
-            />
-            <StatPill
-              icon={Star}
-              value={loading ? "—" : totalStars}
-              label="Total Stars"
-            />
-            <StatPill
-              icon={Users}
-              value={loading ? "—" : user?.followers ?? "—"}
-              label="Followers"
-            />
-            <StatPill
-              icon={Github}
-              value={loading ? "—" : user?.following ?? "—"}
-              label="Following"
-            />
-          </div>
 
           {/* Top repositories */}
           {!errored && (
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5 max-w-6xl mx-auto">
-              {(loading ? Array.from({ length: 6 }) : repos).map(
+              {(loading ? Array.from({ length: FEATURED_REPOS.length }) : repos).map(
                 (repo, index) => {
                   const r = repo as GitHubRepo | undefined;
                   return (
@@ -190,7 +160,7 @@ const GitHubSection = () => {
                         <ExternalLink className="w-4 h-4 text-muted-foreground opacity-0 group-hover:opacity-100 transition-opacity shrink-0" />
                       </div>
                       <p className="text-sm text-muted-foreground line-clamp-2 mb-4 min-h-[2.5rem]">
-                        {r?.description || "No description provided."}
+                        {r?.description}
                       </p>
                       <div className="flex items-center gap-4 text-xs text-muted-foreground">
                         {r?.language && (
@@ -205,14 +175,6 @@ const GitHubSection = () => {
                             {r.language}
                           </span>
                         )}
-                        <span className="flex items-center gap-1">
-                          <Star className="w-3.5 h-3.5" />
-                          {r?.stargazers_count ?? 0}
-                        </span>
-                        <span className="flex items-center gap-1">
-                          <GitFork className="w-3.5 h-3.5" />
-                          {r?.forks_count ?? 0}
-                        </span>
                       </div>
                     </motion.a>
                   );

@@ -41,9 +41,9 @@ const AboutSection = () => {
               <p className="text-muted-foreground text-lg leading-relaxed mb-8">
                 I'm a <span className="text-primary font-semibold">Full Stack Software Engineer</span> with
                 3+ years building production SaaS on React and Node.js. I love turning complex problems into
-                clean, scalable systems — and I've scaled a multi-tenant platform to{" "}
-                <span className="text-primary font-semibold">8+ enterprise organizations</span> while cutting
-                page loads 40% and release time 50%.
+                clean, scalable systems. Today I'm a{" "}
+                <span className="text-primary font-semibold">Senior SDE at Brillio</span>, building a greenfield
+                Amazon Connect contact-center app on AWS — and on the side I ship AI features with LLMs and RAG.
               </p>
               <a
                 href="/resume.pdf"
