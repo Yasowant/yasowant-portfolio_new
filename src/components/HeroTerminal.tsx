@@ -157,8 +157,7 @@ const HeroTerminal = () => {
           <span>
             <a className="text-primary hover:underline" href="https://github.com/Yasowant" target="_blank" rel="noopener noreferrer">github</a> ·{" "}
             <a className="text-primary hover:underline" href="https://www.linkedin.com/in/yasowant-nayak" target="_blank" rel="noopener noreferrer">linkedin</a> ·{" "}
-            <a className="text-primary hover:underline" href="https://www.instagram.com/yasowant.exe/" target="_blank" rel="noopener noreferrer">instagram</a> ·{" "}
-            <a className="text-primary hover:underline" href="https://x.com/yash2062" target="_blank" rel="noopener noreferrer">x</a>
+            <a className="text-primary hover:underline" href="https://www.instagram.com/yasowant.exe/" target="_blank" rel="noopener noreferrer">instagram</a>
           </span>
         );
       case "ai":
