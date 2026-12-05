@@ -13,7 +13,7 @@ import {
 } from "@/components/ui/command";
 import {
   User, Code2, Bot, FolderGit2, Github, Briefcase, Route, BookOpen, HelpCircle, Mail,
-  Download, Copy, SunMoon, CalendarClock, Newspaper, Clock, Linkedin, Instagram, Twitter,
+  Download, Copy, SunMoon, CalendarClock, Newspaper, Clock, Linkedin, Instagram,
   ArrowUpRight, Sparkles, Layers,
 } from "lucide-react";
 import { toast } from "sonner";
@@ -43,7 +43,6 @@ const socials = [
   { name: "GitHub", url: "https://github.com/Yasowant", icon: Github },
   { name: "LinkedIn", url: "https://www.linkedin.com/in/yasowant-nayak", icon: Linkedin },
   { name: "Instagram @yasowant.exe", url: "https://www.instagram.com/yasowant.exe/", icon: Instagram },
-  { name: "X / Twitter", url: "https://x.com/yash2062", icon: Twitter },
   { name: "Medium", url: "https://medium.com/@yasowant1998", icon: Newspaper },
 ];
 
@@ -90,7 +89,7 @@ const CommandPalette = () => {
             className="[&_[cmdk-group-heading]]:px-3 [&_[cmdk-group-heading]]:font-mono [&_[cmdk-group-heading]]:text-[11px] [&_[cmdk-group-heading]]:uppercase [&_[cmdk-group-heading]]:tracking-wider [&_[cmdk-group-heading]]:text-muted-foreground [&_[cmdk-input]]:h-14 [&_[cmdk-item]]:px-3 [&_[cmdk-item]]:py-2.5 [&_[cmdk-item]]:rounded-lg [&_[cmdk-item]]:gap-3 [&_[cmdk-item]_svg]:h-4 [&_[cmdk-item]_svg]:w-4 [&_[cmdk-item][data-selected=true]]:bg-primary/10 [&_[cmdk-item][data-selected=true]]:text-foreground"
           >
             <div className="flex items-center gap-2 px-4 pt-3 font-mono text-xs text-muted-foreground">
-              <span className="text-accent">›</span> yasowant.dev
+              <span className="text-accent">›</span> yasowantdev.info
             </div>
             <CommandInput placeholder="Type a command or search…" />
             <CommandList className="max-h-[min(60vh,420px)] pb-2">
