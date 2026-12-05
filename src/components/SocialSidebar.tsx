@@ -1,4 +1,4 @@
-import { Github, Twitter, Linkedin, Instagram } from 'lucide-react';
+import { Github, Linkedin, Instagram } from 'lucide-react';
 
 const socials = [
   {
@@ -10,11 +10,6 @@ const socials = [
     icon: Instagram,
     href: 'https://www.instagram.com/yasowant.exe/',
     label: 'Instagram',
-  },
-  {
-    icon: Twitter,
-    href: 'https://x.com/yash2062',
-    label: 'X (Twitter)',
   },
   {
     icon: Linkedin,
