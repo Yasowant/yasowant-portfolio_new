@@ -31,5 +31,7 @@ export function scrollToTarget(target: string | HTMLElement | number) {
 /** Jump to the very top instantly (used on route changes). */
 export function scrollToTopInstant() {
   if (instance) instance.scrollTo(0, { immediate: true, force: true });
-  window.scrollTo(0, 0);
+  // "instant" overrides the html { scroll-behavior: smooth } rule, so a route
+  // change jumps to the top instead of animating all the way up.
+  window.scrollTo({ top: 0, left: 0, behavior: "instant" });
 }
