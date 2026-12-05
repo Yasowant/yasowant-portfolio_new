@@ -76,7 +76,7 @@ const Tile = ({
   <motion.div
     initial={{ opacity: 0, y: 24 }}
     whileInView={{ opacity: 1, y: 0 }}
-    viewport={{ once: true, margin: "-60px" }}
+    viewport={{ once: true, margin: "0px 0px 250px 0px" }}
     transition={{ duration: 0.5, delay, ease: [0.22, 1, 0.36, 1] }}
     className={`glass-card card-glow rounded-3xl p-6 overflow-hidden ${className}`}
   >
@@ -105,7 +105,7 @@ const SkillsSection = () => {
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
+          viewport={{ once: true, margin: "0px 0px 250px 0px" }}
           transition={{ duration: 0.6 }}
           className="text-center mb-10"
         >
