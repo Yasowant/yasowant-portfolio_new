@@ -17,9 +17,11 @@ const experiences = [
     period: "Nov 2026 - Present",
     location: "Bangalore, India",
     description:
-      "Senior Software Development Engineer at Brillio, a global digital technology consulting company — building backend-heavy full-stack solutions with Node.js and React for enterprise clients.",
+      "Senior Software Development Engineer at Brillio, a global digital technology consulting company — building backend-heavy, cloud-native solutions on AWS for enterprise clients, currently on a greenfield Amazon Connect contact-center (IVR) application.",
     highlights: [
       "Joined Brillio's Bangalore engineering team as a Senior SDE (Nov 2026)",
+      "Building a new Amazon Connect IVR application from scratch with Amazon Lex, AWS Lambda, DynamoDB and Terraform (IaC)",
+      "Earned the AWS Skill Builder Amazon Connect Communications Specialist learning plan badge (Dec 2026)",
       "Focused on backend-heavy full-stack delivery — Node.js, Express, REST APIs and React",
       "Bringing 3+ years of multi-tenant SaaS experience to enterprise client engagements",
     ],
