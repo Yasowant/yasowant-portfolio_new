@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from "framer-motion";
 
 /**
  * Full-screen intro preloader.
- * Draws the "›y_" terminal logo mark with the Yasowant.dev wordmark, then fades the whole overlay away to
+ * Draws the "›y_" terminal logo mark with the yasowantdev.info wordmark, then fades the whole overlay away to
  * reveal the portfolio underneath.
  */
 const SEEN_KEY = "preloader-seen";
@@ -52,7 +52,7 @@ const Preloader = () => {
               fill="none"
               xmlns="http://www.w3.org/2000/svg"
               role="img"
-              aria-label="Loading Yasowant.dev"
+              aria-label="Loading yasowantdev.info"
               initial={{ scale: 0.85, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
               transition={{ duration: 0.45, ease: "easeOut" }}
@@ -104,8 +104,8 @@ const Preloader = () => {
               transition={{ delay: 0.35, duration: 0.4 }}
               className="font-mono font-bold text-xl tracking-tight"
             >
-              <span className="text-foreground">Yasowant</span>
-              <span className="gradient-text">.dev</span>
+              <span className="text-foreground">yasowantdev</span>
+              <span className="gradient-text">.info</span>
             </motion.p>
           </div>
         </motion.div>
