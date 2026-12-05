@@ -5,7 +5,7 @@ This is the source code for **Yasowant Nayak’s personal portfolio website**, b
 
 ## 🌐 Live URL
 
-👉 [https://yasowant.dev](https://yasowant.dev)
+👉 [https://www.yasowantdev.info](https://www.yasowantdev.info)
 
 ---
 
@@ -102,6 +102,6 @@ vercel --prod
 
 ## 🔧 Custom Domain
 
-If deploying on platforms like Vercel or Netlify, you can easily connect a custom domain (e.g. `yasowant.dev`) from their dashboard.
+If deploying on platforms like Vercel or Netlify, you can easily connect a custom domain (e.g. `yasowantdev.info`) from their dashboard.
 
 ---
