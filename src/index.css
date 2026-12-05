@@ -155,9 +155,6 @@
     );
     background-size: 200% auto;
   }
-  .gradient-text.text-glow {
-    animation: gradient-pan 6s linear infinite;
-  }
 
   .text-glow {
     text-shadow: 0 0 24px hsl(var(--glow) / 0.45);
@@ -184,7 +181,6 @@
       hsl(var(--gradient-end)),
       hsl(var(--gradient-start))
     );
-    animation: conic-spin 8s linear infinite;
   }
 
   .gradient-border {
