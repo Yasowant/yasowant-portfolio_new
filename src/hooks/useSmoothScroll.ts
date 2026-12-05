@@ -12,7 +12,11 @@ export function useSmoothScroll() {
     if (typeof window === "undefined") return;
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const coarse = window.matchMedia("(pointer: coarse)").matches;
-    if (reduce || coarse) return;
+    // Lenis eased every wheel tick, which made the page feel slow and laggy.
+    // Native scrolling is instant and smooth on all devices, so it stays off.
+    // Anchor jumps still glide via scrollToTarget()'s native fallback.
+    const ENABLE_LENIS = false;
+    if (!ENABLE_LENIS || reduce || coarse) return;
 
     let raf = 0;
     let destroyed = false;
