@@ -223,7 +223,7 @@ const HireDetail = () => {
                       See shipped work
                     </span>
                     <span className="block text-xs text-muted-foreground">
-                      Four production applications
+                      Production applications
                     </span>
                   </Link>
                 </li>
