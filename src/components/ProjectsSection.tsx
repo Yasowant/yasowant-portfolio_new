@@ -303,7 +303,7 @@ const ProjectCard = ({
 
 const ProjectsSection = () => {
   const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, margin: "-50px" });
+  const isInView = useInView(ref, { once: true, margin: "0px 0px 250px 0px" });
 
   return (
     <section id="projects" className="section-padding overflow-hidden">
