@@ -76,7 +76,7 @@ const stack = [
 
 const AISection = () => {
   const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, margin: "-80px" });
+  const isInView = useInView(ref, { once: true, margin: "0px 0px 250px 0px" });
 
   return (
     <section id="ai" className="section-padding relative overflow-hidden">
