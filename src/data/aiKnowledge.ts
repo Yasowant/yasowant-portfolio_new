@@ -57,8 +57,8 @@ const profile: KnowledgeChunk[] = [
   },
   {
     id: "contact",
-    title: "Contact, social links, Instagram and X (Twitter)",
-    text: "Email: yasowant1998@gmail.com. Instagram: @yasowant.exe (instagram.com/yasowant.exe) for dev tips and build updates. X (Twitter): @yash2062 (x.com/yash2062). LinkedIn: linkedin.com/in/yasowant-nayak. GitHub: github.com/Yasowant. Medium: medium.com/@yasowant1998. Resume: yasowantdev.info/resume.pdf. Or use the contact form on the site.",
+    title: "Contact, social links and Instagram",
+    text: "Email: yasowant1998@gmail.com. Instagram: @yasowant.exe (instagram.com/yasowant.exe) for dev tips and build updates. LinkedIn: linkedin.com/in/yasowant-nayak. GitHub: github.com/Yasowant. Medium: medium.com/@yasowant1998. Resume: yasowantdev.info/resume.pdf. Or use the contact form on the site.",
     url: `${SITE}/#contact`,
   },
 ];
