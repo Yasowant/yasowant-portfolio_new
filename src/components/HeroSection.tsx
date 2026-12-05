@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Github, Linkedin, Mail, Instagram, Twitter, Download, Sparkles, ArrowUpRight, Award } from "lucide-react";
+import { Github, Linkedin, Mail, Instagram, Download, Sparkles, ArrowUpRight, Award } from "lucide-react";
 import profilePhoto from "@/assets/profile-photo.jpg";
 import { useTilt } from "@/hooks/useTilt";
 import { openAIChat } from "@/lib/aiChatBus";
@@ -13,9 +13,6 @@ const HeroSection = () => {
   return (
     <section className="relative flex items-center justify-center overflow-hidden">
       <div className="absolute inset-0 -z-10 overflow-hidden">
-        {/* Animated aurora */}
-        <div className="aurora" />
-
         {/* Grid with radial fade */}
         <div className="grid-fade absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.045)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.045)_1px,transparent_1px)] bg-[size:44px_44px]" />
 
@@ -39,9 +36,9 @@ const HeroSection = () => {
           >
             <div className="relative w-64 h-64 md:w-80 md:h-80">
               {/* Soft glowing halo */}
-              <div className="absolute -inset-6 rounded-full bg-primary/20 blur-3xl animate-glow-pulse" />
+              <div className="absolute -inset-6 rounded-full bg-primary/20 blur-3xl" />
 
-              {/* Rotating conic gradient ring */}
+              {/* Conic gradient ring */}
               <div className="conic-ring absolute inset-0 rounded-full opacity-80 p-[3px]">
                 <div className="w-full h-full rounded-full bg-background" />
               </div>
@@ -60,7 +57,7 @@ const HeroSection = () => {
                 className="absolute inset-3 w-[calc(100%-24px)] h-[calc(100%-24px)] rounded-full object-cover shadow-2xl shadow-primary/20 transition-all duration-300"
               />
 
-              {/* Orbiting tech badges */}
+              {/* Tech badges */}
               {([
                 { label: "React", icon: "React", pos: "-top-3 -left-4", delay: "" },
                 { label: "TypeScript", icon: "TypeScript", pos: "-top-2 -right-5", delay: "animate-float-delayed" },
@@ -70,7 +67,7 @@ const HeroSection = () => {
               ] as const).map((b) => (
                 <div
                   key={b.label}
-                  className={`absolute ${b.pos} ${b.delay || "animate-float"} glass-card rounded-full px-3 py-1.5 flex items-center gap-2 text-sm font-semibold shadow-lg`}
+                  className={`absolute ${b.pos} glass-card rounded-full px-3 py-1.5 flex items-center gap-2 text-sm font-semibold shadow-lg`}
                 >
                   {b.icon ? (
                     <TechIcon name={b.icon} className="w-4 h-4" />
@@ -237,7 +234,6 @@ const HeroSection = () => {
                 { icon: Github, href: "https://github.com/Yasowant", label: "GitHub" },
                 { icon: Linkedin, href: "https://linkedin.com/in/yasowant-nayak", label: "LinkedIn" },
                 { icon: Instagram, href: "https://www.instagram.com/yasowant.exe/", label: "Instagram @yasowant.exe" },
-                { icon: Twitter, href: "https://x.com/yash2062", label: "X (Twitter) @yash2062" },
                 { icon: Mail, href: "mailto:yasowant1998@gmail.com", label: "Email" },
               ].map(({ icon: Icon, href, label }, i) => (
                 <a
