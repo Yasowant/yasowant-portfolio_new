@@ -21,7 +21,7 @@ const experiences = [
     highlights: [
       "Joined Brillio's Bangalore engineering team as a Senior SDE (Nov 2026)",
       "Building a new Amazon Connect IVR application from scratch with Amazon Lex, AWS Lambda, DynamoDB and Terraform (IaC)",
-      "Earned the AWS Skill Builder Amazon Connect Communications Specialist learning plan badge (Dec 2026)",
+      "NEW: Earned the AWS Skill Builder Amazon Connect Communications Specialist learning plan badge (Dec 2026)",
       "Focused on backend-heavy full-stack delivery — Node.js, Express, REST APIs and React",
       "Bringing 3+ years of multi-tenant SaaS experience to enterprise client engagements",
     ],
@@ -219,19 +219,34 @@ const ExperienceSection = () => {
 
                     {/* Highlights */}
                     <ul className="space-y-2.5">
-                      {exp.highlights.map((highlight, hIndex) => (
-                        <motion.li
-                          key={hIndex}
-                          initial={{ opacity: 0, x: -10 }}
-                          whileInView={{ opacity: 1, x: 0 }}
-                          viewport={{ once: true }}
-                          transition={{ delay: hIndex * 0.08 }}
-                          className="flex items-start gap-2.5 text-sm"
-                        >
-                          <CheckCircle2 className="w-4 h-4 mt-0.5 text-primary shrink-0" />
-                          <span className="text-foreground/85">{highlight}</span>
-                        </motion.li>
-                      ))}
+                      {exp.highlights.map((raw, hIndex) => {
+                        const isNew = raw.startsWith("NEW: ");
+                        const highlight = isNew ? raw.slice(5) : raw;
+                        return (
+                          <motion.li
+                            key={hIndex}
+                            initial={{ opacity: 0, x: -10 }}
+                            whileInView={{ opacity: 1, x: 0 }}
+                            viewport={{ once: true }}
+                            transition={{ delay: hIndex * 0.08 }}
+                            className={`flex items-start gap-2.5 text-sm ${
+                              isNew
+                                ? "rounded-lg border border-amber-400/50 bg-amber-400/10 px-2.5 py-2 -mx-1 shadow-md shadow-amber-500/10"
+                                : ""
+                            }`}
+                          >
+                            <CheckCircle2 className={`w-4 h-4 mt-0.5 shrink-0 ${isNew ? "text-amber-400" : "text-primary"}`} />
+                            <span className="text-foreground/85">
+                              {isNew && (
+                                <span className="mr-1.5 inline-flex rounded-full bg-gradient-to-r from-amber-400 to-orange-500 px-1.5 py-0.5 align-middle text-[10px] font-bold uppercase tracking-wide text-black">
+                                  New
+                                </span>
+                              )}
+                              {highlight}
+                            </span>
+                          </motion.li>
+                        );
+                      })}
                     </ul>
                   </div>
                 </motion.div>
