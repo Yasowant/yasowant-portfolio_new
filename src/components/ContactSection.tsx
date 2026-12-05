@@ -1,7 +1,7 @@
 import BookCallButton from "@/components/BookCallButton";
 import { motion, useInView } from "framer-motion";
 import { useRef, useState } from "react";
-import { Mail, Github, Linkedin, Instagram, Twitter, MapPin, Send } from "lucide-react";
+import { Mail, Github, Linkedin, Instagram, MapPin, Send } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 import emailjs from "@emailjs/browser";
 
@@ -30,18 +30,12 @@ const contactInfo = [
     value: "@yasowant.exe",
     href: "https://www.instagram.com/yasowant.exe/",
   },
-  {
-    icon: Twitter,
-    label: "X (Twitter)",
-    value: "@yash2062",
-    href: "https://x.com/yash2062",
-  },
   { icon: MapPin, label: "Location", value: "Bangalore, India", href: null },
 ];
 
 const ContactSection = () => {
   const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, margin: "-100px" });
+  const isInView = useInView(ref, { once: true, margin: "0px 0px 250px 0px" });
   const { toast } = useToast();
   const [loading, setLoading] = useState(false);
   const [formData, setFormData] = useState({
