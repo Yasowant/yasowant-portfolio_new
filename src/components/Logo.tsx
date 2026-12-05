@@ -4,14 +4,14 @@ interface LogoProps {
   /** Rendered height of the mark in pixels. */
   height?: number;
   className?: string;
-  /** Show the "Yasowant.dev" wordmark next to the mark (same lockup as the reels). */
+  /** Show the "yasowantdev.info" wordmark next to the mark (same lockup as the reels). */
   showName?: boolean;
 }
 
 /**
- * Brand mark for Yasowant.dev — a terminal prompt "›y_" inside a dark rounded
+ * Brand mark for yasowantdev.info — a terminal prompt "›y_" inside a dark rounded
  * tile, painted with the blue→green brand gradient. The underscore cursor
- * blinks, the same as the logo ending used in the @yasowant.dev reels.
+ * blinks.
  */
 const Logo = ({ height = 32, className = "", showName = true }: LogoProps) => {
   const id = useId().replace(/:/g, "");
@@ -26,7 +26,7 @@ const Logo = ({ height = 32, className = "", showName = true }: LogoProps) => {
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         role="img"
-        aria-label="Yasowant.dev"
+        aria-label="yasowantdev.info"
         className="shrink-0 drop-shadow-[0_4px_14px_hsl(var(--glow)/0.35)] transition-transform duration-300 group-hover/logo:-rotate-6"
       >
         <defs>
@@ -62,8 +62,8 @@ const Logo = ({ height = 32, className = "", showName = true }: LogoProps) => {
 
       {showName && (
         <span className="font-mono font-bold text-[1.05rem] tracking-tight leading-none">
-          <span className="text-foreground">Yasowant</span>
-          <span className="gradient-text">.dev</span>
+          <span className="text-foreground">yasowantdev</span>
+          <span className="gradient-text">.info</span>
         </span>
       )}
     </span>
