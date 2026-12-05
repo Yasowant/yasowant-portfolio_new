@@ -51,7 +51,7 @@ h1{font-size:${"${size}"}px;line-height:1.08;letter-spacing:-2px;margin:auto 0 2
 .meta{font-family:'JetBrains Mono',monospace;font-size:22px;color:#8b98a5;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
 .tag{color:#9fb3c8;background:#ffffff0d;border:1px solid #ffffff1a;border-radius:8px;padding:4px 12px;font-size:19px}
 </style></head><body><div class="grid"></div><div class="g1"></div><div class="g2"></div>
-<div class="wrap"><div class="top"><img src="${markUri}" width="56" height="56"><span class="wm">Yasowant<span class="grad">.dev</span></span><span class="kicker">${esc(kicker)}</span></div>
+<div class="wrap"><div class="top"><img src="${markUri}" width="56" height="56"><span class="wm">yasowantdev<span class="grad">.info</span></span><span class="kicker">${esc(kicker)}</span></div>
 <h1>${esc(title)}</h1>
 <div class="meta"><span>${esc(meta)}</span>${tags.map((t) => `<span class="tag">${esc(t)}</span>`).join("")}</div></div>
 <div class="bar"></div></body></html>`;
