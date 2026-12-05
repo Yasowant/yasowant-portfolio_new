@@ -9,7 +9,7 @@ import { usePageMeta, SITE_URL, PERSON_ID } from "@/hooks/usePageMeta";
 
 const TITLE = "Projects & Case Studies | Yasowant Nayak";
 const DESCRIPTION =
-  "Production software built by Yasowant Nayak: an AI study planner, a multi-tenant survey SaaS, an emergency-response platform and a hotel booking system — built with React, TypeScript, Node.js, MongoDB and PostgreSQL.";
+  "Production software built by Yasowant Nayak: an AI study planner and a multi-tenant survey SaaS — built with React, TypeScript, Node.js and MongoDB.";
 const CANONICAL = `${SITE_URL}/projects`;
 
 const ProjectsIndex = () => {
@@ -56,11 +56,9 @@ const ProjectsIndex = () => {
           <span className="gradient-text">Projects &amp; Case Studies</span>
         </h1>
         <p className="text-lg text-muted-foreground leading-relaxed">
-          Yasowant Nayak has designed, built and deployed four production
-          applications: Esscentra Prep, an AI interview and exam preparation
-          planner; Survesy, a multi-tenant survey SaaS; SmaartQR, an emergency
-          response platform serving 50,000+ registered users; and GrandReserve,
-          a hotel booking platform with Stripe checkout.
+          Yasowant Nayak has designed, built and deployed production
+          applications including Esscentra Prep, an AI interview and exam
+          preparation planner, and Survesy, a multi-tenant survey SaaS.
         </p>
       </header>
 
