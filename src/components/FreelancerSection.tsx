@@ -108,7 +108,7 @@ const services = [
 
 const FreelancerSection = () => {
   const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, margin: "-100px" });
+  const isInView = useInView(ref, { once: true, margin: "0px 0px 250px 0px" });
   const { region, setRegion, auto } = useRegion();
   const current = getRegion(region);
 
