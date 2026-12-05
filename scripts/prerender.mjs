@@ -160,7 +160,7 @@ const projectsIndexRoute = {
   head: {
     title: `Projects & Case Studies | ${NAME}`,
     description:
-      "Production software built by Yasowant Nayak: an AI study planner, a multi-tenant survey SaaS, an emergency-response platform and a hotel booking system — built with React, TypeScript, Node.js, MongoDB and PostgreSQL.",
+      "Production software built by Yasowant Nayak: an AI study planner and a multi-tenant survey SaaS — built with React, TypeScript, Node.js and MongoDB.",
     canonical: `${SITE}/projects`,
     ogType: "website",
     keywords: projects.flatMap((p) => p.tech).join(", "),
