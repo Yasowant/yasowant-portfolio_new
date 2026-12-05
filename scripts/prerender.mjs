@@ -519,7 +519,6 @@ Last updated: ${TODAY}
 - GitHub: https://github.com/Yasowant
 - LinkedIn: https://www.linkedin.com/in/yasowant-nayak
 - Instagram: https://www.instagram.com/yasowant.exe (@yasowant.exe)
-- X (Twitter): https://x.com/yash2062 (@yash2062)
 - Medium: https://medium.com/@yasowant1998
 - Resume (PDF): ${SITE}/resume.pdf
 
